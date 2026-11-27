@@ -6,7 +6,7 @@ Fictional FinTech case study on fact-checking AI-generated investor briefs using
 **A FinTech case study on catching AI hallucinations before they reach investors.**
 
 
-Author: [Your Name] · BBA (FinTech), Chitkara Business School · Tools: Claude, ChatGPT, Perplexity · [Month Year]
+Author: Diksha Aggarwal · BBA (FinTech), Chitkara Business School · Tools: Claude, ChatGPT, Perplexity · 2026
 
 
 ## The case
